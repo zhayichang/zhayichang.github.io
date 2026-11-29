@@ -405,6 +405,13 @@ window.photoSeries = [
         "height": 720
       },
       {
+        "title": "北京·冬日礼物",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%86%AC%E6%97%A5%E7%A4%BC%E7%89%A9-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%86%AC%E6%97%A5%E7%A4%BC%E7%89%A9-large.jpg",
+        "width": 606,
+        "height": 720
+      },
+      {
         "title": "北京·北京师范大学",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%8C%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%8C%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6-large.jpg",
@@ -482,11 +489,25 @@ window.photoSeries = [
         "height": 456
       },
       {
+        "title": "北京·日落橘子海",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%97%A5%E8%90%BD%E6%A9%98%E5%AD%90%E6%B5%B7-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%97%A5%E8%90%BD%E6%A9%98%E5%AD%90%E6%B5%B7-large.jpg",
+        "width": 720,
+        "height": 370
+      },
+      {
         "title": "北京·景山·夕阳归鸟",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%99%AF%E5%B1%B1%C2%B7%E5%A4%95%E9%98%B3%E5%BD%92%E9%B8%9F-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%99%AF%E5%B1%B1%C2%B7%E5%A4%95%E9%98%B3%E5%BD%92%E9%B8%9F-large.jpg",
         "width": 720,
         "height": 425
+      },
+      {
+        "title": "北京·朝阳公园·秋日城市",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%9C%9D%E9%98%B3%E5%85%AC%E5%9B%AD%C2%B7%E7%A7%8B%E6%97%A5%E5%9F%8E%E5%B8%82-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%9C%9D%E9%98%B3%E5%85%AC%E5%9B%AD%C2%B7%E7%A7%8B%E6%97%A5%E5%9F%8E%E5%B8%82-large.jpg",
+        "width": 720,
+        "height": 421
       },
       {
         "title": "北京·灯火之路",
