@@ -510,13 +510,6 @@ window.photoSeries = [
         "height": 480
       },
       {
-        "title": "北京·蓝调新城",
-        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E8%93%9D%E8%B0%83%E6%96%B0%E5%9F%8E-thumb.jpg",
-        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E8%93%9D%E8%B0%83%E6%96%B0%E5%9F%8E-large.jpg",
-        "width": 720,
-        "height": 406
-      },
-      {
         "title": "北京·西总布胡同",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E8%A5%BF%E6%80%BB%E5%B8%83%E8%83%A1%E5%90%8C-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E8%A5%BF%E6%80%BB%E5%B8%83%E8%83%A1%E5%90%8C-large.jpg",
