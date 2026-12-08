@@ -185,6 +185,13 @@ window.photoSeries = [
         "height": 411
       },
       {
+        "title": "北京·颐和园·金光穿洞",
+        "thumb": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E9%87%91%E5%85%89%E7%A9%BF%E6%B4%9E-thumb.jpg",
+        "large": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E9%87%91%E5%85%89%E7%A9%BF%E6%B4%9E-large.jpg",
+        "width": 720,
+        "height": 354
+      },
+      {
         "title": "北京·颐和园·门",
         "thumb": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E9%97%A8-thumb.jpg",
         "large": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E9%97%A8-large.jpg",
@@ -370,6 +377,13 @@ window.photoSeries = [
         "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E8%A5%BF%E5%8D%8E%E9%97%A8%C2%B7%E6%AA%90%E4%B8%8A%E6%98%A5%E7%A7%8B-large.jpg",
         "width": 663,
         "height": 720
+      },
+      {
+        "title": "北京·颐和园·冬日余温",
+        "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%86%AC%E6%97%A5%E4%BD%99%E6%B8%A9-thumb.jpg",
+        "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%86%AC%E6%97%A5%E4%BD%99%E6%B8%A9-large.jpg",
+        "width": 720,
+        "height": 439
       }
     ]
   },
