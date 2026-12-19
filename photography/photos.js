@@ -594,6 +594,20 @@ window.photoSeries = [
         "height": 411
       },
       {
+        "title": "北京·颐和园·冬日城市",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%86%AC%E6%97%A5%E5%9F%8E%E5%B8%82-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%86%AC%E6%97%A5%E5%9F%8E%E5%B8%82-large.jpg",
+        "width": 720,
+        "height": 480
+      },
+      {
+        "title": "北京·颐和园·夜幕",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%A4%9C%E5%B9%95-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%A4%9C%E5%B9%95-large.jpg",
+        "width": 720,
+        "height": 369
+      },
+      {
         "title": "北京·颐和园·西郊线",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E8%A5%BF%E9%83%8A%E7%BA%BF-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E8%A5%BF%E9%83%8A%E7%BA%BF-large.jpg",
