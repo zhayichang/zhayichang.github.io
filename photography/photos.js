@@ -150,6 +150,13 @@ window.photoSeries = [
         "height": 480
       },
       {
+        "title": "北京·故宫·雪落宫檐",
+        "thumb": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E9%9B%AA%E8%90%BD%E5%AE%AB%E6%AA%90-thumb.jpg",
+        "large": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E9%9B%AA%E8%90%BD%E5%AE%AB%E6%AA%90-large.jpg",
+        "width": 720,
+        "height": 480
+      },
+      {
         "title": "北京·智化寺·梨花",
         "thumb": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E6%99%BA%E5%8C%96%E5%AF%BA%C2%B7%E6%A2%A8%E8%8A%B1-thumb.jpg",
         "large": "images/%E5%9B%9B%E6%97%B6%20SEASONS/%E5%8C%97%E4%BA%AC%C2%B7%E6%99%BA%E5%8C%96%E5%AF%BA%C2%B7%E6%A2%A8%E8%8A%B1-large.jpg",
@@ -267,13 +274,6 @@ window.photoSeries = [
     "title": "在场 PRESENSE",
     "photos": [
       {
-        "title": "上海·复兴西路",
-        "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E4%B8%8A%E6%B5%B7%C2%B7%E5%A4%8D%E5%85%B4%E8%A5%BF%E8%B7%AF-thumb.jpg",
-        "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E4%B8%8A%E6%B5%B7%C2%B7%E5%A4%8D%E5%85%B4%E8%A5%BF%E8%B7%AF-large.jpg",
-        "width": 720,
-        "height": 480
-      },
-      {
         "title": "北京·中山公园·金秋之下",
         "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%C2%B7%E9%87%91%E7%A7%8B%E4%B9%8B%E4%B8%8B-thumb.jpg",
         "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%C2%B7%E9%87%91%E7%A7%8B%E4%B9%8B%E4%B8%8B-large.jpg",
@@ -372,6 +372,13 @@ window.photoSeries = [
         "height": 720
       },
       {
+        "title": "北京·故宫·珠颈斑鸠",
+        "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E7%8F%A0%E9%A2%88%E6%96%91%E9%B8%A0-thumb.jpg",
+        "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E7%8F%A0%E9%A2%88%E6%96%91%E9%B8%A0-large.jpg",
+        "width": 614,
+        "height": 720
+      },
+      {
         "title": "北京·西华门·檐上春秋",
         "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E8%A5%BF%E5%8D%8E%E9%97%A8%C2%B7%E6%AA%90%E4%B8%8A%E6%98%A5%E7%A7%8B-thumb.jpg",
         "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E8%A5%BF%E5%8D%8E%E9%97%A8%C2%B7%E6%AA%90%E4%B8%8A%E6%98%A5%E7%A7%8B-large.jpg",
@@ -384,6 +391,13 @@ window.photoSeries = [
         "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E9%A2%90%E5%92%8C%E5%9B%AD%C2%B7%E5%86%AC%E6%97%A5%E4%BD%99%E6%B8%A9-large.jpg",
         "width": 720,
         "height": 439
+      },
+      {
+        "title": "北京·鼓楼·城市路口",
+        "thumb": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E9%BC%93%E6%A5%BC%C2%B7%E5%9F%8E%E5%B8%82%E8%B7%AF%E5%8F%A3-thumb.jpg",
+        "large": "images/%E5%9C%A8%E5%9C%BA%20PRESENSE/%E5%8C%97%E4%BA%AC%C2%B7%E9%BC%93%E6%A5%BC%C2%B7%E5%9F%8E%E5%B8%82%E8%B7%AF%E5%8F%A3-large.jpg",
+        "width": 720,
+        "height": 306
       }
     ]
   },
@@ -503,6 +517,13 @@ window.photoSeries = [
         "height": 456
       },
       {
+        "title": "北京·故宫·檐与影",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E6%AA%90%E4%B8%8E%E5%BD%B1-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E6%AA%90%E4%B8%8E%E5%BD%B1-large.jpg",
+        "width": 720,
+        "height": 480
+      },
+      {
         "title": "北京·日落橘子海",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%97%A5%E8%90%BD%E6%A9%98%E5%AD%90%E6%B5%B7-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E6%97%A5%E8%90%BD%E6%A9%98%E5%AD%90%E6%B5%B7-large.jpg",
@@ -564,6 +585,13 @@ window.photoSeries = [
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E8%BF%9B%E5%9F%8E%E4%B9%8B%E8%B7%AF-large.jpg",
         "width": 720,
         "height": 480
+      },
+      {
+        "title": "北京·钟楼归鸟",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%92%9F%E6%A5%BC%E5%BD%92%E9%B8%9F-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E9%92%9F%E6%A5%BC%E5%BD%92%E9%B8%9F-large.jpg",
+        "width": 720,
+        "height": 411
       },
       {
         "title": "北京·颐和园·西郊线",
@@ -632,6 +660,13 @@ window.photoSeries = [
         "large": "images/%E8%BF%9C%E6%96%B9%20HORIZON/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E5%8D%88%E9%97%A8-large.jpg",
         "width": 720,
         "height": 476
+      },
+      {
+        "title": "北京·故宫·藻井流光",
+        "thumb": "images/%E8%BF%9C%E6%96%B9%20HORIZON/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E8%97%BB%E4%BA%95%E6%B5%81%E5%85%89-thumb.jpg",
+        "large": "images/%E8%BF%9C%E6%96%B9%20HORIZON/%E5%8C%97%E4%BA%AC%C2%B7%E6%95%85%E5%AE%AB%C2%B7%E8%97%BB%E4%BA%95%E6%B5%81%E5%85%89-large.jpg",
+        "width": 720,
+        "height": 480
       },
       {
         "title": "呼和浩特·红石崖高山草原",
