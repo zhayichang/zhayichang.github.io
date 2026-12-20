@@ -489,6 +489,13 @@ window.photoSeries = [
         "height": 351
       },
       {
+        "title": "北京·国家大剧院",
+        "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%9B%BD%E5%AE%B6%E5%A4%A7%E5%89%A7%E9%99%A2-thumb.jpg",
+        "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%9B%BD%E5%AE%B6%E5%A4%A7%E5%89%A7%E9%99%A2-large.jpg",
+        "width": 720,
+        "height": 434
+      },
+      {
         "title": "北京·城与古今",
         "thumb": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%9F%8E%E4%B8%8E%E5%8F%A4%E4%BB%8A-thumb.jpg",
         "large": "images/%E5%9F%8E%E5%B8%82%20CITY/%E5%8C%97%E4%BA%AC%C2%B7%E5%9F%8E%E4%B8%8E%E5%8F%A4%E4%BB%8A-large.jpg",
